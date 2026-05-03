@@ -1,0 +1,38 @@
+Reference,Value,Part Number,Qty,Description,Supplier
+U1,STM32F407VGT6,STM32F407VGT6,1,Cortex-M4F 168MHz FPU LQFP100,DigiKey
+U2,SIM7600,SIM7600E-H,1,4G LTE module SMS+HTTP+voice DTMF,AliExpress/Waveshare
+U3,MT8870,MT8870DE,1,DTMF tone decoder IC SOIC-18,DigiKey
+U4,TL072,TL072CP,2,Dual op-amp for PI front-end (2 stages),DigiKey
+U5,NEO-M8N,NEO-M8N-0-10,1,u-blox GPS 2.5m CEP UART,DigiKey/SparkFun
+Q1,IRF9640,IRF9640PBF,1,P-channel MOSFET PI pulse switch 200V,DigiKey
+D1-D4,1N4148,1N4148WT,4,Fast-recovery diode back-EMF clamp,DigiKey
+R1,150R 2W,CMF55150R00FHEK,1,PI coil damping resistor,DigiKey
+R2,10k,CRCW080510K0FKEA,4,HPF + op-amp feedback + divider,DigiKey
+R3,100k,CRCW0805100KFKEA,1,Battery divider upper R1,DigiKey
+R4,33k,CRCW080533K0FKEA,1,Battery divider lower R2,DigiKey
+R5,100R,CRCW0805100RFKEA,1,IRF9640 gate resistor,DigiKey
+C1,100pF,CC0805JRNPO9BB101,1,HPF capacitor fc=160kHz (GSM rejection),DigiKey
+C2,100nF,CC0805KRX7R9BB104,10,Decoupling caps (all ICs),DigiKey
+C3,2200uF/16V,EEU-FC1C222B,2,Bulk caps — logic rail and SIM7600 rail,DigiKey
+C4,100uF/25V,EEEFK1E101P,2,Additional bulk caps servo + filter rails,DigiKey
+L1,100uH,SRR1260-101Y,2,Pi-filter inductors for camera power noise,DigiKey
+COIL,25cm search coil,Custom wound,1,20T 1mm enamelled Cu wire ~300uH,Self-wound
+SHIELD,Copper foil,3M 1181,0.5m,Coil EMI shield one-end grounded only,Electronics store
+BOOM,PVC tube,25cm x 32mm,1,Non-metallic coil mounting arm,Hardware store
+DRV1-2,BTS7960,BTS7960 module,2,43A H-bridge motor driver,AliExpress
+M1-M4,DC gear motor,JGA25-370 12V,4,300RPM 12V gear motor 4WD,AliExpress
+BUCK1,LM2596-5V,LM2596S-5.0,1,5V 3A logic rail buck converter,DigiKey
+BUCK2,LM2596-ADJ,LM2596S-ADJ,1,4V 3A SIM7600 dedicated rail,DigiKey
+BUCK3,LM2596-12V,LM2596S-12.0,1,12V 1A camera noise-isolated rail,DigiKey
+BAT1,LiPo 3S 5000mAh,30C minimum,1,11.1V main power supply,HobbyKing
+CHG1,LiPo charger,IMAX B6AC,1,Balance charger 3S LiPo,Amazon
+CAM1,4G IP Camera,4G LTE cam module,1,Independent SIM slot pan/tilt camera,Amazon
+SD1,MicroSD socket,MEM2055-00-140-01-A,1,SPI micro-SD for detection logging,DigiKey
+OLED,SSD1306 0.96",Generic,1,128x64 OLED display I2C,AliExpress
+BZ1,Piezo buzzer 5V,CEM-1206S,1,Detection alert buzzer,DigiKey
+LED1,Red 5mm,LTL-4231N,1,Detection LED,DigiKey
+LED2,Green 5mm,LTL-4231G,1,Status LED,DigiKey
+SW1,Main power,KCD2-201N,1,20A rocker switch,Amazon
+J1,XT60 connector,XT60,2,Battery main power connector,HobbyKing
+J2,SWD header,22-28-4030,1,4-pin SWD programming header,DigiKey
+J3,UART debug,22-28-4030,1,3-pin UART debug header,DigiKey

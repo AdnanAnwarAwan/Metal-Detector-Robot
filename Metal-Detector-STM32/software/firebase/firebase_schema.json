@@ -1,0 +1,34 @@
+{
+  "_comment": "Metal Detector Robot — Firebase Realtime Database Schema",
+  "telemetry": {
+    "battery_v": 11.4,
+    "lat": 33.684422,
+    "lon": 73.047882,
+    "detection_count": 3,
+    "pi_threshold": 150,
+    "kalman_baseline": 2048.5,
+    "signal_dbm": -72,
+    "mode": "SCANNING",
+    "timestamp": 1746230400
+  },
+  "detections": {
+    "001": {
+      "lat": 33.684422,
+      "lon": 73.047882,
+      "signal_strength": 287,
+      "battery_v": 11.4,
+      "timestamp": 1746230400
+    },
+    "002": {
+      "lat": 33.684511,
+      "lon": 73.047901,
+      "signal_strength": 312,
+      "battery_v": 11.3,
+      "timestamp": 1746230545
+    }
+  },
+  "rules": {
+    ".read": "auth != null",
+    ".write": "auth != null"
+  }
+}
